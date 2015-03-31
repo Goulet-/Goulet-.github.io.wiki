@@ -1,7 +1,7 @@
 ## What should be on your website?
 
 ## Portfolio Pieces 
-EachPiece will have 
+Each piece will have 
 
 * Description 
 * Thumbnail Image
